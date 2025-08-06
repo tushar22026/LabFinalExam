@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="356.0" prefWidth="494.0" spacing="15.0" style="-fx-background-color: #F5F5F5;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="QuizController">
+
+    <padding>
+        <Insets bottom="20" left="20" right="20" top="20" />
+    </padding>
+
+    <Label fx:id="questionLabel" alignment="CENTER" prefHeight="26.0" prefWidth="389.0" text="প্রশ্ন এখানে" wrapText="true">
+        <font>
+            <Font name="Noto Sans Bengali" size="14.0" />
+        </font>
+    </Label>
+
+    <RadioButton fx:id="opt1" alignment="TOP_LEFT" text="বিকল্প ১" />
+    <RadioButton fx:id="opt2" alignment="TOP_LEFT" text="বিকল্প ২" />
+    <RadioButton fx:id="opt3" alignment="TOP_LEFT" text="বিকল্প ৩" />
+    <RadioButton fx:id="opt4" alignment="TOP_LEFT" text="বিকল্প ৪" />
+
+    <Label fx:id="timerLabel" text="সময় বাকি: ৩০ সেকেন্ড" />
+
+    <HBox alignment="CENTER" spacing="10">
+        <Button onAction="#handleNext" style="-fx-background-color: #0288D1;" text="পরবর্তী">
+            <font>
+                <Font name="Noto Sans Bengali" size="14.0" />
+            </font>
+        </Button>
+        <Button onAction="#handleExit" style="-fx-background-color: #F44336;" text="বাহির হও">
+            <font>
+                <Font name="Noto Sans Bengali" size="14.0" />
+            </font>
+        </Button>
+    </HBox>
+</VBox>
